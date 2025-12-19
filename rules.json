@@ -1,0 +1,7 @@
+[
+    {
+    "src_ip": "any",
+    "dst_ip": "10.0.0.1",
+    "action": "deny"
+    }
+]
